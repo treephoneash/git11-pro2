@@ -31,4 +31,9 @@ public class Main {
         if (b == 0) return 0;
         return a % b;
     }
+
+    public static int divide(int a, int b) {
+        if (b == 0) return 0;
+        return a / b;
+    }
 }
