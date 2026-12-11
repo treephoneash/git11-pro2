@@ -9,6 +9,7 @@ public class Main {
 
         //JavaScript
         System.out.println("Welcome to JavaScript programming!");
+        System.out.println("I am a programmer in training");
     }
 
     public static void sayHello(String message) {
