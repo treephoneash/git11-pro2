@@ -11,4 +11,7 @@ public class Main {
     public static void sayHello(String message) {
         System.out.println(message);
     }
+
+    public static int add(int a, int b) {
+        return a + b;
 }
