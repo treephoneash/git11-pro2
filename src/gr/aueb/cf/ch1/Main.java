@@ -6,6 +6,9 @@ public class Main {
         System.out.println("Hello Coding Factory!");
         System.out.println("Welcome to Java Programming!");
         System.out.println("Join us and learn Java Programming!");
+
+        #JavaScript
+        System.out.println("Welcome to JavaScript programming!");
     }
 
     public static void sayHello(String message) {
