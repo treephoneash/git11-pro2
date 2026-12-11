@@ -7,7 +7,7 @@ public class Main {
         System.out.println("Welcome to Java Programming!");
         System.out.println("Join us and learn Java Programming!");
 
-        #JavaScript
+        //JavaScript
         System.out.println("Welcome to JavaScript programming!");
     }
 
